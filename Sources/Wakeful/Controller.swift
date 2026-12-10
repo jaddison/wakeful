@@ -116,9 +116,9 @@ final class Controller {
     private var assertionReason: String {
         if detector.isActive {
             let names = detector.sessionApps.map(name(for:)).sorted().joined(separator: ", ")
-            return "Stay Awake: on a call\(names.isEmpty ? "" : " (\(names))")"
+            return "Wakeful: on a call\(names.isEmpty ? "" : " (\(names))")"
         }
-        return "Stay Awake: manual"
+        return "Wakeful: manual"
     }
 
     private func selectedAppRunning() -> Bool {

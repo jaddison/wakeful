@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds build/Stay Awake.app, signed for this Mac only.
+# Builds build/Wakeful.app, signed for this Mac only.
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -10,10 +10,10 @@ fi
 
 swift build -c release
 
-APP="build/Stay Awake.app"
+APP="build/Wakeful.app"
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS"
-cp .build/release/StayAwake "$APP/Contents/MacOS/"
+cp .build/release/Wakeful "$APP/Contents/MacOS/"
 cp Resources/Info.plist "$APP/Contents/"
 codesign --force --sign - "$APP"
 

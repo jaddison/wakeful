@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import StayAwake
+@testable import Wakeful
 
 private let t0 = Date(timeIntervalSinceReferenceDate: 0)
 

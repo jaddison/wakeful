@@ -135,7 +135,7 @@ final class SettingsWindow {
     func show(settings: Settings) {
         if window == nil {
             let w = NSWindow(contentViewController: NSHostingController(rootView: SettingsView(settings: settings)))
-            w.title = "Stay Awake Settings"
+            w.title = "Wakeful Settings"
             w.styleMask = [.titled, .closable]
             w.isReleasedWhenClosed = false
             w.center()

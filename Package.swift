@@ -2,12 +2,12 @@
 import PackageDescription
 
 let package = Package(
-    name: "StayAwake",
+    name: "Wakeful",
     platforms: [.macOS("14.4")],
     targets: [
         .executableTarget(
-            name: "StayAwake",
-            path: "Sources/StayAwake",
+            name: "Wakeful",
+            path: "Sources/Wakeful",
             linkerSettings: [
                 .linkedFramework("CoreAudio"),
                 .linkedFramework("CoreMediaIO"),
@@ -16,9 +16,9 @@ let package = Package(
             ]
         ),
         .testTarget(
-            name: "StayAwakeTests",
-            dependencies: ["StayAwake"],
-            path: "Tests/StayAwakeTests"
+            name: "WakefulTests",
+            dependencies: ["Wakeful"],
+            path: "Tests/WakefulTests"
         ),
     ]
 )

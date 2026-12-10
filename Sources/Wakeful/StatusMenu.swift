@@ -60,7 +60,7 @@ final class StatusMenu: NSObject, NSMenuDelegate {
         menu.addItem(.separator())
 
         add("Settings…", #selector(showSettings), key: ",")
-        add("Quit Stay Awake", #selector(quit), key: "q")
+        add("Quit Wakeful", #selector(quit), key: "q")
     }
 
     private func buildInfoMenu() {
@@ -97,7 +97,7 @@ final class StatusMenu: NSObject, NSMenuDelegate {
 
         menu.addItem(.separator())
         add("Settings…", #selector(showSettings), key: ",")
-        add("Quit Stay Awake", #selector(quit), key: "q")
+        add("Quit Wakeful", #selector(quit), key: "q")
     }
 
     @discardableResult
@@ -131,7 +131,7 @@ final class StatusMenu: NSObject, NSMenuDelegate {
             : "cup.and.saucer"
         if name != iconName, let button = item.button {
             iconName = name
-            var image = NSImage(systemSymbolName: name, accessibilityDescription: "Stay Awake")
+            var image = NSImage(systemSymbolName: name, accessibilityDescription: "Wakeful")
             if controller.isAwake {
                 image = image?.withSymbolConfiguration(.init(paletteColors: [Self.activeColor]))
                 image?.isTemplate = false

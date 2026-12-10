@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleIdentifier</key>
-    <string>local.stayawake.oncalls</string>
+    <string>local.wakeful</string>
     <key>CFBundleName</key>
-    <string>Stay Awake</string>
+    <string>Wakeful</string>
     <key>CFBundleDisplayName</key>
-    <string>Stay Awake</string>
+    <string>Wakeful</string>
     <key>CFBundleExecutable</key>
-    <string>StayAwake</string>
+    <string>Wakeful</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>

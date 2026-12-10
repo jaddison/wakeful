@@ -1,4 +1,4 @@
-# Stay Awake
+# Wakeful
 
 Menu bar app that keeps the display awake (stops the idle screen lock) while you're on a call.
 
@@ -7,8 +7,8 @@ Menu bar app that keeps the display awake (stops the idle screen lock) while you
 Needs macOS 14.4+ and Xcode installed (Command Line Tools alone lack the SwiftUI macro plugins).
 
 ```sh
-./build.sh                      # → build/Stay Awake.app
-open "build/Stay Awake.app"
+./build.sh                      # → build/Wakeful.app
+open "build/Wakeful.app"
 ```
 
 Copy the app to `/Applications` before turning on **Launch at login**.
@@ -35,7 +35,7 @@ Copy the app to `/Applications` before turning on **Launch at login**.
 ## Check detection from a terminal
 
 ```sh
-"build/Stay Awake.app/Contents/MacOS/StayAwake" --probe
+"build/Wakeful.app/Contents/MacOS/Wakeful" --probe
 ```
 
 ## Tests
